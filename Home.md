@@ -1,0 +1,11 @@
+InventureX crowdfund marketing helps entrepreneurs raise money and launch profitable business ventures. Partnering with InventureX allows you to get crowdfund marketing experts behind your project. They use a combination of crowdfund marketing, branding, and advertising expertise to help you gain exposure and maximize your funding.
+
+InventureX is known for its performance based crowdfund marketing approach. When InventureX partners with an entrepreneur or inventor to bring their idea into the crowdfunding arena, they share in the success. This helps InventureX work with some of the biggest ideas and create lasting partnerships with clients.
+
+The InventureX crowdfunding promotions are designed to identify a reach your perfect target audience. They also have extensive relationships with the crowdfunding community, allowing them to get the support and backing of Kickstarter users. This allows you to drive sales and backing from your core target audience as well as the larger crowdfunding community. Visit [InventureX crowdfunding reviews](https://inventurex.com/testimonials) to learn more.
+
+The crowdfund marketing strategy used by InventureX has been proven to work for crowdfunding campaigns of all types. InventureX has had success in with various kinds of crowdfunding projects. Whether you have a traditional crowdfunding campaign consisting of a physical product or gadget, or you need to raise money for a mobile app or service, InventureX can guide you through the process.
+
+Raising money for your business with crowdfunding can be difficult without the right strategy in place. Without the proper planning your project can fall short of its funding goal. InventureX reviews your idea and puts in place a winning strategy to launch and fund your project before you launch. This strategy consists of three core elements: preparation, launch, and promotions. 
+
+InventureX builds interest for your project before you even launch it. This strategy has proven to be an effective way to hit larger funding goals. InventureX has helped launch crowdfunding projects that have raised six figures and even seven figure amounts. Depending on your funding goal, InventureX will put in place the ideal strategy and planning to ensure your success. Get in touch with their team at [https://InventureX.com](https://inventurex.com).  
